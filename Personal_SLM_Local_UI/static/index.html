@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Personal SLM Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Workspace sidebar">
+      <a class="brand" href="/" aria-label="Personal SLM home">
+        <span class="brandmark">✦</span>
+        <span class="brand-copy"><b>Personal SLM</b><small>PRIVATE AI WORKSPACE</small></span>
+      </a>
+      <button class="newchat" id="newChat" type="button"><span class="plus">＋</span> New conversation</button>
+      <div class="side-label">YOUR ASSISTANT</div>
+      <div class="side-info"><span class="pulse"></span><div><b>Model ready</b><small>Running locally on this PC</small></div></div>
+      <div class="side-bottom"><span class="lock">♧</span><div><b>Private by design</b><small>Your resume stays on this computer.</small></div></div>
+    </aside>
+
+    <main class="main">
+      <div class="mobilebar">
+        <a class="brand" href="/" aria-label="Personal SLM home">
+          <span class="brandmark">✦</span><span class="brand-copy"><b>Personal SLM</b><small>PRIVATE AI</small></span>
+        </a>
+        <button class="mobile-newchat" id="mobileNewChat" type="button" aria-label="Start new conversation" title="New conversation">＋</button>
+      </div>
+
+      <header class="page-header">
+        <div class="heading-copy">
+          <div class="eyebrow">PERSONAL KNOWLEDGE ASSISTANT</div>
+          <h1>Ask your Personal SLM</h1>
+          <p class="sub">Your own trained AI assistant, ready to help.</p>
+        </div>
+        <div class="status"><span class="pulse"></span><span>Local model online</span></div>
+      </header>
+
+      <section class="chat-area" id="chatArea" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="hero-icon">✦</div>
+          <h2>What would you like to know?</h2>
+          <p>Ask me anything about your resume, education, skills, projects or experience.</p>
+          <div class="suggestions">
+            <button class="suggestion" type="button"><span class="suggestion-icon">✧</span><span>What are my technical skills?</span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" type="button"><span class="suggestion-icon">⌂</span><span>Which college am I studying at?</span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" type="button"><span class="suggestion-icon">▤</span><span>What projects have I completed?</span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" type="button"><span class="suggestion-icon">✎</span><span>Tell me about my education.</span><span class="suggestion-arrow">↗</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <form class="composer" id="chatForm">
+        <label class="sr-only" for="question">Your message</label>
+        <textarea id="question" rows="1" placeholder="Ask your Personal SLM anything…" autocomplete="off"></textarea>
+        <button class="send" type="submit" aria-label="Send message" title="Send message">↑</button>
+        <div class="composer-bottom"><span>Private · Runs on this device</span><span class="hint">Enter to send <i>·</i> Shift + Enter for new line</span></div>
+      </form>
+      <footer><span>Personal SLM <i>·</i> Custom-trained Transformer</span><span id="modelMeta">Loading model details…</span></footer>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

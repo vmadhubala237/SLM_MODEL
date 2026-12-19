@@ -1,0 +1,4 @@
+How to reuse this model without training again
+1. Open your Personal SLM notebook in a new Colab session and run Cells 1 and 2.
+2. In Cell 3, upload your resume .json AND this personal_slm_model.zip together.
+3. Run Cells 4 to 14 in order. Because the ZIP is present, training cells load the saved model instead of training.

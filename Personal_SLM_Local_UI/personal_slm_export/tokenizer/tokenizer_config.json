@@ -1,0 +1,18 @@
+{
+  "type": "word_and_punctuation_scratch_tokenizer",
+  "special_tokens": [
+    "<pad>",
+    "<unk>",
+    "<bos>",
+    "<eos>",
+    "<ctx>",
+    "<sep>",
+    "<q>",
+    "<a>"
+  ],
+  "token_regex": "\\s*\\w+|\\s*[^\\w\\s]",
+  "unicode_normalization": "NFKC",
+  "whitespace": "collapsed to single spaces",
+  "question_lowercasing": true,
+  "vocab_size": 286
+}

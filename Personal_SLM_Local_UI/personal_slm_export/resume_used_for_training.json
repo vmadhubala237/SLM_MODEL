@@ -1,0 +1,93 @@
+{
+  "name": "MADHU BALA V",
+  "title": "AI Engineer",
+  "contact": {
+    "location": "Coimbatore, Tamil Nadu",
+    "phone": "+91-9344987915",
+    "email": "vmadhubala237@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/madhu-bala-b27bba344?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "github": "https://github.com/vmadhubala237"
+  },
+  "Education": [
+    {
+      "institution": "Kathir College of Engineering",
+      "degree": "B.Tech - Artificial Intelligence and Data Science",
+      "cgpa": "8.9",
+      "duration": "06/2024 – 05/2028",
+      "location": "Coimbatore, India"
+    },
+    {
+      "institution": "Spark Matric Higher Secondary School",
+      "degree": "Higher Secondary (12th) - Bio-Maths",
+      "percentage": "83%",
+      "duration": "2023 – 2024",
+      "location": "Vellore, India"
+    }
+  ],
+  "Coursework / Skills": [
+    "Machine Learning",
+    "Deep Learning",
+    "Generative AI",
+    "Natural Language Processing (NLP)"
+  ],
+  "Projects": [
+    {
+      "name": "AI-Powered Resume Analyzer",
+      "technologies": "Python, Machine Learning, NLP, Streamlit, Pandas, Scikit-learn",
+      "date": "MM YYYY",
+      "description": [
+        "Developed an AI-powered application that analyzes uploaded resumes, extracts relevant information, and identifies technical skills.",
+        "Evaluates how well a candidate's resume matches a given job description, helping candidates identify missing skills and improve their resumes."
+      ]
+    }
+  ],
+  "Internship": [
+    {
+      "organization": "Smart Yugam Academy",
+      "role": "AI Engineer Intern",
+      "duration": "VERIFY INTERNSHIP DATES",
+      "location": "Coimbatore, India",
+      "responsibilities": [
+        "Develop and build AI-powered applications.",
+        "Design and train machine learning models."
+      ]
+    }
+  ],
+  "Technical Skills": {
+    "Languages": [
+      "Python",
+      "SQL"
+    ],
+    "Developer Tools": [
+      "Git & GitHub",
+      "Jupyter Notebook",
+      "Google Colab",
+      "VS Code"
+    ],
+    "Technologies / Frameworks": [
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "OpenCV",
+      "Hugging Face",
+      "Prompt Engineering",
+      "MySQL",
+      "MongoDB (Basics)"
+    ],
+    "Soft Skills": [
+      "Problem Solving",
+      "Analytical Thinking",
+      "Communication",
+      "Critical Thinking",
+      "Team Collaboration"
+    ]
+  },
+  "Certifications": [
+    "Infosys Springboard",
+    "OS Code SIH 2026",
+    "KGISL Hackathon"
+  ]
+}
